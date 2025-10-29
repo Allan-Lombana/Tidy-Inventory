@@ -1,0 +1,1112 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1C1C1C;
+    text-align: center;
+}
+
+.secret{
+    color: #1C1C1C;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    background: transparent;
+}
+
+
+* {
+    scrollbar-width: thin;
+}
+
+*::-webkit-scrollbar-thumb {
+    background-color: #555;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1C1C1C;
+    padding: 2px;
+    border-bottom: 1px solid #E2E2E2;
+    z-index: 3;
+}
+
+header #logo {
+    position: absolute;
+    height: 95%;
+    left: 0;
+    border-radius: 50%;
+}
+
+header #ajustes {
+    position: absolute;
+    bottom: 13px;
+    height: 40%;
+    right: 12px;
+}
+
+
+header h1 {
+    font-size: 19px;
+    color: #E2E2E2;
+}
+
+
+.OP div{
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    
+}
+.container {
+    padding: 25px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: white;
+}
+
+/* LINEA AZUL, RETROCEDER */
+.OP .selected {
+    border-bottom: 3px solid #1073EA;
+    border-radius: 0%;
+}
+
+#contenidoEscanear,
+#contenidoManual {
+    display: none;
+}
+
+.OP {
+    position: fixed;
+    top: 52.4px;
+    left: 0;
+    width: calc(100% - 41px);
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 20px;
+    height: 15px;
+    background-color: #1C1C1C;
+    cursor: pointer;
+    border-bottom: 1px solid #E2E2E2;
+    transition: border-bottom-color .3s ease-in-out;
+    z-index: 2;
+}
+/* Linea Azul larga */
+
+.OP div {
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    height: 22.4px;
+    width: 300px;
+    border-bottom: 2px;
+}
+
+.opciones1 {
+    position: relative;
+    overflow: hidden;
+    
+}
+
+
+.opciones1 .opcion-linea {
+    position: absolute;
+    left: 50%;
+    width: 50%;
+    height: 2px;
+    background-color: #00419D;
+    transform: translateX(-50%);
+    display: none;
+    border-radius: 2px;
+    visibility: hidden;
+}
+
+.opciones1.selected .opcion-linea {
+    display: block;
+}
+
+main section{
+    color: white;
+}
+
+.menu_principal {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: calc(100% - 20px);
+    background-color: #333333;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 60px;
+    padding: 12px 10px;
+    z-index: 2;
+}
+
+
+.menu-img{
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 31px;
+    height: 31px;
+}
+
+/* FONDO AZUL DE OPCIONES. RECORDAR CAMBIAR LA CLASE DE BODY */
+
+.fondo-azul::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 40px;
+    border-radius: 30%;
+    background-color: #00419D;
+    z-index: -1;
+}
+
+.menu {
+    position: relative;
+    display: inline-block;
+    padding-top: 35px;
+    cursor: pointer;
+    font-size: 13px;
+    color: white;
+    user-select: none;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+}
+
+#inicio {
+    margin-left: 8px;
+}
+
+#inventario {
+    margin-left: 20px;
+}
+
+#actualizaciones {
+    margin-left: 20px;
+}
+
+#estadisticas {
+    margin-left: 20px;
+}
+
+
+main {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+section img{
+    height: 200px;
+    width: 200px;
+}
+
+section h1{
+    padding: 0px;
+}
+
+.header-dropdown {
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #1C1C1C;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    top: 100px;
+    right: 0;
+}
+
+.header-dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #333333;
+}
+
+.imagen-p {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+
+.imagen-p2 {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+}
+
+.imagen-pp {
+    width: 145px;
+    height: 145px;
+    border-radius: 10px;
+}   
+
+.info {
+    text-align: left;
+}
+
+.imagen-tabla, .detalles-p {
+    padding-bottom: 50px;
+}
+
+.inventario-tabla{
+    margin-left: 20px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+}
+
+.modal h2{
+    color: white;
+}
+
+.modal-contenido {
+    background-color: #212227;
+    margin: 15% auto;
+    margin-top: 150px;
+    padding: 20px;
+    border: 1px;
+    max-width: 70%;
+    max-height: 65%;
+    overflow: auto;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    border-radius: 6px;
+}
+
+.cerrar {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cerrar:hover,
+.cerrar:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.products-table {
+    display: none;
+}
+
+.tabla-categoria img{
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.regresar-btn {
+    position: absolute;
+    top: 97px;
+    left: 10px;
+    max-width: 30px;
+    height: auto;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.regresar-btn2 {
+    position: absolute;
+    top: 102px;
+    left: 25px;
+    max-width: 30px;
+    height: auto;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.regresar_categorias {
+    position: absolute;
+    top: 109px;
+    left: 50px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.tabla-categoria{
+    border-spacing: 25px;
+    border-collapse: separate;
+    margin: 0 auto;
+}
+
+.mas{
+    position: fixed;
+    right: 15px;
+    bottom: 100px;
+    height: 70px;
+    width: 70px;
+}
+
+.color_blanco{
+    color: white;
+}
+
+.input-cantidad {
+    color: black;
+    width: 85%;
+    background-color: white;
+    height: 24px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    padding: 4px;
+}
+
+.modal-productos {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color:#212227;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    width: 350px;
+    height: 65%;
+    border-radius: 10px;
+    overflow: auto;
+
+}
+
+
+
+.modal-productos2 {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color:#212227;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    width: 350px;
+    height: 42%;
+    border-radius: 10px;
+    overflow: auto;
+
+}
+
+#cantidad_vendida_modal {
+    color: black;
+    width: 85%;
+    height: 24px; 
+    background-color: white;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    padding: 4px;
+    border: 1px solid #ccc; 
+}
+
+.modal-productos3 {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color:#212227;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    width: 350px;
+    height: 36%;
+    border-radius: 10px;
+    overflow: auto;
+
+}
+
+
+.close-productos {
+    position: absolute;
+    top: 1px;
+    right: 10px;
+    cursor: pointer;
+    font-size: 35px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"]{
+    color: black;
+    width: 85%;
+    background-color: white;
+    height: 24px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    padding: 4px;
+}
+
+select {
+    appearance: none;
+    background-color: #f2f2f2;
+    padding: 9px;
+    border-radius: 5px;
+    width: 88%;
+    font-size: 12px;
+}
+
+label {
+    text-align: left;
+    display: block;
+    margin-bottom: 10px;
+    margin-left: 22px;
+    font-size: 16px;
+}
+
+
+
+input[type="file"] {
+    color: black;
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 5px;
+    width: 83%;
+    font-size: 14px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    background-color: #f2f2f2;
+
+}
+
+input[type="file"]::-webkit-file-upload-button {
+    visibility: hidden;
+    display: none;
+}
+
+input[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin-bottom: 10px;
+    width: 40%;
+}
+
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+#modalProductos h2 {
+    background-color: #2b2a2a;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px 5px 0 0;
+    margin-top: 0;
+    width: 100%;
+    box-sizing: border-box;
+    border-bottom: 2px solid #333333;
+}
+
+
+.fila-ajustes{
+    text-align: left;
+}
+
+
+.fila-ajustes .imagen-editar img {
+    margin-right: 5px;
+    height: 29px;
+    width: 29px;
+    margin-right: 10px;
+    margin-left: 5px;
+}
+
+.formulario-edicion {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color:#212227;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    width: 350px;
+    height: 65%;
+    border-radius: 10px;
+    overflow: auto;
+}
+
+.formulario-edicion2 {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color:#212227;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    width: 350px;
+    height: 40%;
+    border-radius: 10px;
+    overflow: auto;
+}
+
+.modal-content .cerrar_editar{
+    position: absolute;
+    top: 1px;
+    right: 10px;
+    cursor: pointer;
+    font-size: 35px;
+}
+
+.modal-content .cerrar_editar2{
+    position: absolute;
+    top: 1px;
+    right: 10px;
+    cursor: pointer;
+    font-size: 35px;
+}
+
+.titulo-editar {
+    background-color: #2b2a2a;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px 5px 0 0;
+    margin-top: 0;
+    width: 100%;
+    box-sizing: border-box;
+    border-bottom: 2px solid #333333;
+}
+
+.datos {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 35px;
+    border-spacing: 10px;
+    border: 1px solid #1C1C1C;
+    border-radius: 30px;
+    background: #232429;
+}
+
+.datos th {
+    padding: 5px;
+    text-align: center;
+    background-color: #232429;
+    color: white;
+    width: 33.33%;
+}
+
+
+.datos-container {
+    max-height: 20%;
+    overflow-y: auto;
+}
+
+.text-datos {
+    font-size: 18px;
+    text-align: left;
+    margin-left: 45px;
+}
+
+.img-datos {
+    width: 35%;
+    height: 35%;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.camera-container {
+    width: 350px;
+    max-width: 600px;
+    height: 300px;
+    margin: 20px auto;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+.cantidad-selector {
+    display: flex;
+    align-items: center;
+}
+
+.cantidad-selector label {
+    margin-right: 10px; 
+    margin-left: 0px; 
+    margin-top: 5px;
+    font-size: 17px;
+}
+
+.quantity-button {
+    width: 20px; 
+    height: 20px; 
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    text-align: center;
+    line-height: 0px; 
+    font-size: 18px;
+}
+
+.quantity-button:active {
+    background-color: #ddd;
+}
+
+.cantidad-selector input {
+    width:40px; 
+    text-align: center;
+    border: 1px solid #ccc;
+    margin: 0 5px;
+    height: 20px; 
+    line-height: 0px; 
+    padding: 0;
+    font-size: 18px;
+}
+
+.escanear-color{
+    color: white;
+}
+
+.imagen-por{
+    height: 32px;
+    width: 32px;
+    margin-left: 7px;
+    margin-top: 0px;
+}
+
+.imagen-por3{
+    height: 32px;
+    width: 32px;
+    margin-left: 7px;
+    margin-top: 0px;
+}
+
+.boton-guardar-venta {
+    background-color: #007BFF; 
+    color: white; 
+    border: 2px solid #0056b3; 
+    padding: 10px 20px;
+    font-size: 16px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+}
+
+.boton-guardar-venta:hover {
+    background-color: #0056b3; 
+}
+
+.modal-custom {
+    display: none;
+    position: fixed;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #212227;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    height: 70%;
+    border-radius: 10px;
+    overflow: auto;
+    padding: 20px; 
+}
+
+.modal-custom h2 {
+    color: white;
+    padding: 10px;
+    margin-top: -17px;  
+    text-align: center;  
+}
+
+.modal-content-small {
+    padding: 0px;
+    color: #E2E2E2;
+}
+
+.modal-custom2 {
+    display: none;
+    position: fixed;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #212227;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    height: 30%;
+    border-radius: 10px;
+    overflow: auto;
+    padding: 20px; 
+}
+
+.modal-custom2 h2 {
+    color: white;
+    padding: 10px;
+    margin-top: -17px;  
+    text-align: center;  
+}
+
+.modal-content-small2 {
+    padding: 0px;
+    color: #E2E2E2;
+    align-items: flex-start;
+}
+
+.modal-custom2 p{
+    text-align: left;
+}
+
+.close-small {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 10px;  
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-productos3 button {
+    padding: 10px 15px; 
+    background-color: #1073EA;
+    color: white; 
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; 
+    font-size: 16px; 
+    margin-top: 20px;
+    width: 80%; 
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.modal-productos3 button:hover {
+    background-color: #00419D; 
+    transform: scale(1.05); 
+}
+
+.modal-productos3 button:active {
+    background-color: #003366; 
+    transform: scale(0.95); 
+}
+
+.close-small:hover,
+.close-small:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+
+#lista-productos {
+    list-style: none; 
+    padding: 0;
+}
+
+.producto-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+}
+
+.producto-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    margin-right: 15px; 
+    border-radius: 10px;
+}
+
+.producto-info {
+    display: flex;
+    flex-direction: column;
+    color: #E2E2E2;
+}
+
+.producto-info span {
+    font-size: 14px;
+}
+
+.boton-lista-productos {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.boton-lista-productos:hover {
+    background-color: #0056b3;
+}
+
+.tabla-productos {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-productos th, .tabla-productos td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    color: white;
+}
+
+.btn-modal {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+
+.btn-modal:hover {
+    background-color:#0056b3; 
+}
+
+
+.btn-primary-custom {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    background-color: #007bff;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background-color: #0056b3; 
+    border-color: #0056b3;
+}
+
+.btn-primary-custom:active {
+    background-color: #004085; 
+    border-color: #003766;
+}
+
+.venta-contenedor {
+    background-color: #232429;
+    padding-left: 25px;
+    padding-bottom: 10px;
+    margin: 10px;
+    width: 80%;
+    float: left;
+    margin-left: 35px;
+    margin-bottom: 35px;
+    text-align: left; 
+    border-radius: 15px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); 
+}
+
+
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+}
+
+
+.container {
+    background-color: #212227;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 0 auto;
+    max-width: 320px;
+    color: #E2E2E2;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #E2E2E2;
+}
+
+.alert {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    width: 100%;
+    text-align: center; 
+}
+
+.alert-success {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.alert-danger {
+    background-color: #F44336;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 16px;
+    color: #E2E2E2;
+    margin-left: 10px;
+}
+
+.container .form-control {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-left: 10px;
+    background-color: white;
+    color: black; 
+    height: 35px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #00419D;
+    background-color: #f2f2f2; 
+}
+
+.btn {
+    background-color: #00419D;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #003087;
+}
+
+.btn-primary {
+    background-color: #00419D;
+}
+
+.btn-primary:hover {
+    background-color: #003087;
+}
+
+button[type="submit"] {
+    width: calc(90% - 20px);
+    margin-left: 10px;
+}
+
+.swal2-popup {
+    background-color: #212227;
+    color: #fff; 
+    border-radius: 10px; 
+}
+
+.swal2-title {
+    color: #E2E2E2; 
+    font-size: 18px;
+}
+
+.swal2-content {
+    font-size: 16px; 
+}
+
+.swal2-confirm {
+    background-color: #007bff; 
+    color: #fff; 
+    border-radius: 5px; 
+}
+
+.swal2-cancel {
+    background-color: #333333; 
+    color: #fff; 
+    border-radius: 5px; 
+}
+
+.swal2-popup .swal2-button {
+    font-size: 16px; 
+    padding: 10px 20px; 
+}
+
+.swal2-icon-success {
+    color: #28a745; 
+}
+
+.swal2-icon-error {
+    color: #dc3545; 
+}
+
+.swal2-icon {
+    border: 2px solid #1C1C1C;
+}
+
+.swal2-close {
+    color: #aaa;
+    font-size: 28px; 
+    cursor: pointer; 
+}
+
+.swal2-close:hover {
+    color: #E2E2E2; 
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center; 
+    margin-top: 20px; 
+}
+
+.redes-sociales img {
+    width: 45px ;
+    height: 45px ;
+    margin: 0 10px;
+}
